@@ -1,5 +1,5 @@
 ----
-# PRÁCTICA 6
+# LOCALIZACIÓN MEDIANTE BALIZAS
 ----
 En esta práctica, mediante balizas visuales de tipo AprilTags, debíamos autolocalizarnos en un entorno doméstico.
 
